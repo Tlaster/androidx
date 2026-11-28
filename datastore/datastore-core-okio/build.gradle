@@ -35,6 +35,7 @@ androidXMultiplatform {
     jvm()
     mac()
     linux()
+    mingwX64()
     ios()
     watchos()
     tvos()
@@ -52,7 +53,6 @@ androidXMultiplatform {
             api(project(":datastore:datastore-core"))
             api(libs.kotlinCoroutinesCore)
             api(libs.okio)
-            implementation(libs.kotlinSerializationJson)
         }
         commonTest.dependencies {
             implementation(project(":kruth:kruth"))
@@ -61,10 +61,17 @@ androidXMultiplatform {
             implementation(project(":internal-testutils-datastore"))
         }
 
+        mingwMain.dependencies {
+            // Use Windows Unicode file APIs for application data paths.
+            api("com.squareup.okio:okio:3.18.2")
+        }
+
         nativeMain.dependencies {
             implementation(libs.atomicFu)
         }
         webMain.dependencies {
+            api(libs.kotlinSerializationCore)
+            implementation(libs.kotlinSerializationJson)
             implementation(libs.kotlinXw3c)
         }
     }
