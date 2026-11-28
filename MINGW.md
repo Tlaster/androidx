@@ -13,14 +13,14 @@ original AndroidX Git history and GitHub fork relationship.
 | --- | --- | --- |
 | Room | 3.0.3 | `8d7131f5c528528bee5dc6942aebc7fe90463551` |
 | SQLite | 2.7.1 | `7bbade5b385ef86084f186d9ec7874cd27316545` |
-| DataStore Core/Okio | 1.3.0-alpha11 | `e4bd62f853853bf3522ed15681c58ef28b09ed44` |
+| DataStore Core/Okio | 1.3.0 | `de4cda56f812357e582b3e1aa32bc737636614a2` |
 
 These snapshots are linked from the official release notes for
 [Room 3.0.3](https://developer.android.com/jetpack/androidx/releases/room3#3.0.3),
 [SQLite 2.7.1](https://developer.android.com/jetpack/androidx/releases/sqlite#2.7.1),
-and [DataStore alpha11](https://developer.android.com/jetpack/androidx/releases/datastore#1.3.0-alpha11),
-all released on September 9, 2026. Flare declares SQLite 2.7.0, but Room 3.0.3's
-published dependencies require SQLite 2.7.1.
+and [DataStore 1.3.0](https://developer.android.com/jetpack/androidx/releases/datastore#1.3.0).
+Flare declares SQLite 2.7.0, but Room 3.0.3's published dependencies require
+SQLite 2.7.1.
 
 The SQLite source tree in the Room release snapshot is identical to the SQLite
 2.7.1 snapshot; its version is aligned here. DataStore Core/Okio production sources
@@ -76,7 +76,7 @@ recovery and Flare integration need further validation before production use.
 The nine libraries publish under `moe.tlaster.androidx.room3`,
 `moe.tlaster.androidx.sqlite`, and `moe.tlaster.androidx.datastore`, retaining their
 artifact names. Versions are `3.0.3-mingw-SNAPSHOT`, `2.7.1-mingw-SNAPSHOT`, and
-`1.3.0-alpha11-mingw-SNAPSHOT`, respectively.
+`1.3.0-mingw-SNAPSHOT`, respectively.
 
 Add the [Central Portal snapshot repository](https://central.sonatype.org/publish/publish-portal-snapshots/):
 
@@ -96,7 +96,7 @@ In a MinGW source set:
 implementation("moe.tlaster.androidx.room3:room3-runtime:3.0.3-mingw-SNAPSHOT")
 implementation("moe.tlaster.androidx.room3:room3-paging:3.0.3-mingw-SNAPSHOT")
 implementation("moe.tlaster.androidx.sqlite:sqlite-bundled:2.7.1-mingw-SNAPSHOT")
-implementation("moe.tlaster.androidx.datastore:datastore-core-okio:1.3.0-alpha11-mingw-SNAPSHOT")
+implementation("moe.tlaster.androidx.datastore:datastore-core-okio:1.3.0-mingw-SNAPSHOT")
 ```
 
 Use the official `androidx.room3:room3-compiler:3.0.3` with KSP. These snapshots

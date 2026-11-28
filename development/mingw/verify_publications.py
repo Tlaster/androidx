@@ -9,7 +9,7 @@ repository = Path(sys.argv[1])
 modules = {
     "room3": ("3.0.3-mingw-SNAPSHOT", ["room3-common", "room3-runtime", "room3-paging"]),
     "sqlite": ("2.7.1-mingw-SNAPSHOT", ["sqlite", "sqlite-async", "sqlite-framework", "sqlite-bundled"]),
-    "datastore": ("1.3.0-alpha11-mingw-SNAPSHOT", ["datastore-core", "datastore-core-okio"]),
+    "datastore": ("1.3.0-mingw-SNAPSHOT", ["datastore-core", "datastore-core-okio"]),
 }
 upstream_groups = {f"androidx.{family}" for family in modules}
 expected = {

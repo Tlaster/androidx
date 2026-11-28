@@ -21,7 +21,7 @@ kotlin {
                 implementation("moe.tlaster.androidx.room3:room3-runtime:3.0.3-mingw-SNAPSHOT")
                 implementation("moe.tlaster.androidx.room3:room3-paging:3.0.3-mingw-SNAPSHOT")
                 implementation("moe.tlaster.androidx.sqlite:sqlite-bundled:2.7.1-mingw-SNAPSHOT")
-                implementation("moe.tlaster.androidx.datastore:datastore-core-okio:1.3.0-alpha11-mingw-SNAPSHOT")
+                implementation("moe.tlaster.androidx.datastore:datastore-core-okio:1.3.0-mingw-SNAPSHOT")
             }
         }
         commonTest.dependencies {
